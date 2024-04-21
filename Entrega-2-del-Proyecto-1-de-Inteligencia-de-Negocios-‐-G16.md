@@ -3,8 +3,7 @@
 - Eduardo José Herrera Alba – 201912865 
 - David Cuevas Alba - 202122284
 
-Esta es la segunda etapa del proyecto 1 de analítica de textos del curso de Inteligencia de Negocios. En este proyecto se quería generar una aplicación para las organizaciones que les facilitara el acceso a los modelos desarrollados en la Entrega 1.
-Los datos etiquetados se encuentran en el archivo **particion_prueba_grupo16.csv** dentro la carpeta *data*.
+Esta segunda etapa del Proyecto 1 de analítica de textos se centró en la automatización del proceso de análisis mediante el uso de pipelines. Se desarrolló una aplicación que permite a los usuarios finales acceder fácilmente a los modelos creados en la primera entrega. Los datos etiquetados se encuentran en el archivo particion_prueba_grupo16.csv dentro de la carpeta docs.
 
 ## **Documento de la Entrega:**
 [Documento](https://github.com/BI-Grupo16/BI-Grupo16-Proyecto1_Etapa2/blob/main/docs/Informe%20-%20Proyecto%201%20Etapa%202.pdf)
