@@ -13,8 +13,5 @@ Los datos etiquetados se encuentran en el archivo **particion_prueba_grupo16.csv
 
 Clave del padlet: BIProyBI241
 
-## **Notebook para ejecutar los modelos:**
-[Notebook](https://github.com/BI-Grupo16/BI-Grupo16-Proyecto1_Etapa1/blob/main/proyecto1_etapa1_BI.ipynb)
-
 ## **Datos de prueba con la etiqueta asignada:**
 [Datos](https://github.com/BI-Grupo16/BI-Grupo16-Proyecto1_Etapa2/blob/fd7ca6531053ebd429466db36e48a45b1fd3d95f/docs/particion_prueba_estudiantes.csv)
